@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "i-wanna-die",
+  "version": "${version}",
+  "name": "I Wanna Die...",
+  "description": "A simple server-side suicide mod.",
+  "authors": [],
+  "contact": {},
+  "license": "GPL-3.0",
+  "icon": "assets/i-wanna-die/icon.png",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "moe.nec.iWannaDie.IWannaDie"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
